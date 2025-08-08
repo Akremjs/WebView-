@@ -1,0 +1,32 @@
+name: web_view_demo
+description: Une démo Flutter WebView qui fonctionne sur les plateformes web et mobile.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Pour la compatibilité plateforme web
+  web: ^1.0.0
+  
+  # Pour WebView mobile (décommenter lors de la compilation mobile)
+  # webview_flutter: ^4.4.2
+  
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Inclure les assets si nécessaire
+  assets:
+    - assets/
